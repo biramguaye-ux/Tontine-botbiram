@@ -1,9 +1,9 @@
 const { Telegraf } = require('telegraf');
 const { createClient } = require('@supabase/supabase-js');
-const 【entity-express¦canonical_name=express】 = require('【entity-express¦canonical_name=express】');
+const 【entity-express¦canonical_name=Express】 = require('【entity-express¦canonical_name=Express】');
 require('dotenv').config();
 
-const app = 【entity-express¦canonical_name=express】();
+const app = 【entity-express¦canonical_name=Express】();
 app.get('/', (req, res) => res.send('Bot Tontine en ligne !'));
 app.listen(process.env.PORT || 3000, () => console.log('Serveur OK'));
 
